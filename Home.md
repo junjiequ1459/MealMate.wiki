@@ -1,4 +1,4 @@
-Welcome to the fullstackProject wiki!
+Welcome to the MealMate wiki!
 
 Feature List
 MealMate is a web-based platform that enables users to discover and review restaurants. The application allows users to search for restaurants, view their ratings and operating hours, and leave their own ratings and comments. It functions as a clone of Yelp.
