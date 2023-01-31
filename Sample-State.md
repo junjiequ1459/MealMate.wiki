@@ -1,68 +1,36 @@
-
 ```
 {
-    // string, 22 character unique string business id
-    "business_id": "tnhfDv5Il8EaGSXZGiuQGg",
-
-    // string, the business's name
-    "name": "Garaje",
-
-    // string, the full address of the business
-    "address": "475 3rd St",
-
-    // string, the city
-    "city": "San Francisco",
-
-    // string, 2 character state code, if applicable
-    "state": "CA",
-
-    // string, the postal code
-    "postal code": "94107",
-
-    // float, latitude
-    "latitude": 37.7817529521,
-
-    // float, longitude
-    "longitude": -122.39612197,
-
-    // float, star rating, rounded to half-stars
-    "stars": 4.5,
-
-    // integer, number of reviews
-    "review_count": 1198,
-
-    // integer, 0 or 1 for closed or open, respectively
-    "is_open": 1,
-
-    // object, business attributes to values. note: some attribute values might be objects
-    "attributes": {
-        "RestaurantsTakeOut": true,
-        "BusinessParking": {
-            "garage": false,
-            "street": true,
-            "validated": false,
-            "lot": false,
-            "valet": false
-        },
+  "total": 1316,
+  "businesses": [
+    {
+      "rating": 4.5,
+      "price": "$$",
+      "phone": "+14154212337",
+      "id": "molinari-delicatessen-san-francisco",
+      "categories": [
+        {
+          "alias": "delis",
+          "title": "Delis"
+        }
+      ],
+      "review_count": 910,
+      "name": "Molinari Delicatessen",
+      "url": "https://www.yelp.com/biz/molinari-delicatessen-san-francisco",
+      "coordinates": {
+        "latitude": 37.7983818054199,
+        "longitude": -122.407821655273
+      },
+      "image_url": "http://s3-media4.fl.yelpcdn.com/bphoto/6He-NlZrAv2mDV-yg6jW3g/o.jpg",
+      "location": {
+        "city": "San Francisco",
+        "country": "US",
+        "address2": "",
+        "address3": "",
+        "state": "CA",
+        "address1": "373 Columbus Ave",
+        "zip_code": "94133"
+      }
     },
-
-    // an array of strings of business categories
-    "categories": [
-        "Mexican",
-        "Burgers",
-        "Gastropubs"
-    ],
-
-    // an object of key day to value hours, hours are using a 24hr clock
-    "hours": {
-        "Monday": "10:00-21:00",
-        "Tuesday": "10:00-21:00",
-        "Friday": "10:00-21:00",
-        "Wednesday": "10:00-21:00",
-        "Thursday": "10:00-21:00",
-        "Sunday": "11:00-18:00",
-        "Saturday": "10:00-21:00"
-    }
+  ]
 }
 ```
-
