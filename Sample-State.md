@@ -1,36 +1,42 @@
 ```
 {
-  "total": 1316,
   "businesses": [
     {
-      "rating": 4.5,
-      "price": "$$",
-      "phone": "+14154212337",
-      "id": "molinari-delicatessen-san-francisco",
+      "id": "H4jJ7XB3CetIr1pg56CczQ",
+      "alias": "levain-bakery-new-york",
+      "name": "Levain Bakery",
+      "image_url": "https://s3-media3.fl.yelpcdn.com/bphoto/DH29qeTmPotJbCSzkjYJwg/o.jpg",
+      "is_closed": false,
+      "url": "https://www.yelp.com/biz/levain-bakery-new-york?adjust_creative=yD0aCC5is133nTOmMoAfqg&utm_campaign=yelp_api_v3&utm_medium=api_v3_business_search&utm_source=yD0aCC5is133nTOmMoAfqg",
+      "review_count": 9440,
       "categories": [
         {
-          "alias": "delis",
-          "title": "Delis"
+          "alias": "bakeries",
+          "title": "Bakeries"
         }
       ],
-      "review_count": 910,
-      "name": "Molinari Delicatessen",
-      "url": "https://www.yelp.com/biz/molinari-delicatessen-san-francisco",
+      "rating": 4.5,
       "coordinates": {
-        "latitude": 37.7983818054199,
-        "longitude": -122.407821655273
+        "latitude": 40.779961,
+        "longitude": -73.980299
       },
-      "image_url": "http://s3-media4.fl.yelpcdn.com/bphoto/6He-NlZrAv2mDV-yg6jW3g/o.jpg",
+      "transactions": [],
+      "price": "$$",
       "location": {
-        "city": "San Francisco",
-        "country": "US",
+        "address1": "167 W 74th St",
         "address2": "",
         "address3": "",
-        "state": "CA",
-        "address1": "373 Columbus Ave",
-        "zip_code": "94133"
-      }
+        "city": "New York",
+        "zip_code": "10023",
+        "country": "US",
+        "state": "NY",
+        "display_address": [
+          "167 W 74th St",
+          "New York, NY 10023"
+        ]
+      },
+      "phone": "+19174643769",
+      "display_phone": "(917) 464-3769",
+      "distance": 8115.903194093832
     },
-  ]
-}
 ```
