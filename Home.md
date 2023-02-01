@@ -1,9 +1,9 @@
-[Feature List](https://github.com/junjiequ1459/fullstackProject/wiki/Feature-List)
+* [Feature List](https://github.com/junjiequ1459/fullstackProject/wiki/Feature-List)
 
-[Sample State](https://github.com/junjiequ1459/fullstackProject/wiki/Sample-State)
+* [Sample State](https://github.com/junjiequ1459/fullstackProject/wiki/Sample-State)
 
-[Schema](https://github.com/junjiequ1459/fullstackProject/wiki/Schema)
+* [Schema](https://github.com/junjiequ1459/fullstackProject/wiki/Schema)
 
-[Frontend Routes](https://github.com/junjiequ1459/fullstackProject/wiki/Frontend-Routes)
+* [Frontend Routes](https://github.com/junjiequ1459/fullstackProject/wiki/Frontend-Routes)
 
-[Backend Routes](https://github.com/junjiequ1459/fullstackProject/wiki/Backend-Routes)
+* [Backend Routes](https://github.com/junjiequ1459/fullstackProject/wiki/Backend-Routes)
