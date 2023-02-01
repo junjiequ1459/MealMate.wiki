@@ -8,4 +8,4 @@
 
 * [Backend Routes](https://github.com/junjiequ1459/fullstackProject/wiki/Backend-Routes)
 
-* [Live Page](Yelp.com)
+* [Live Page](https://Yelp.com)
