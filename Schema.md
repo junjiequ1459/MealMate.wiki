@@ -1,3 +1,4 @@
+## USERS
 | Column Name  | DataType       |Details       |
 | -------------| ------------- | ------------- |
 | id           | bigint  |not null, primary key  |
@@ -13,3 +14,19 @@
 * index on session_token, unique: true
 * has_many saved resturants
 * has_many reviews
+
+## Business 
+
+| Column Name  | DataType       |Details       |
+| -------------| ------------- | ------------- |
+| id           | bigint  |not null, primary key  |
+| alias        | string  |not null, indexed, unique  |
+| name         | string  |not null, indexed, unique  |
+| image url    | string  |not null |
+| url          | string  |not null,indexed, unique  |
+| ratings      | int     |not null |
+| coordinates  | obj     |not null |
+| price        |int      |not null |
+| location     |obj      |not null |
+| phone        |string   |not null |
+| distance     |int      |not null |
