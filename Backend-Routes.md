@@ -6,6 +6,34 @@
 
 ```POST /api/users```- sign up 
 
+## Session 
+
+```GET /api/session``` - restore session
+
+```POST /api/session``` - log in
+
+```DELETE /api/session``` - log out
+
+
+## Review
+
+```GET /api/biz/:bizId``` -show review
+
+```PATCH /api/biz/:bizId``` -edit review
+
+```DELETE /api/biz/:bizId``` -delete review
+
+```POST /api/biz/:bizId``` -post review
+
+
+## Favorites
+
+```POST /api/likes``` - favorites a restaurant
+
+```DELETE /api/likes/:id``` - unfavorites a restaurant
+
+
+
 
 
 
