@@ -1,6 +1,7 @@
  ```/```
 * ```Splash```
 
+
 ```/login```
 
  * ```SessionForm```
@@ -9,13 +10,23 @@
 
   * ```SessionForm```
 
-```/business/:businessId```
+```/biz/:bizId```
 
   * ```Business Component```
 
-```/business/:businessId/edit```
+```/biz/:bizId/edit```
 
   * ```BusinessForm```
+
+
+```/map/:bizId```
+
+  * ```GoogleMap```
+
+```/search```
+
+  * ```Search Page```
+
 
 
 work in progress
