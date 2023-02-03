@@ -30,3 +30,16 @@
 | location     |obj      |not null |
 | phone        |string   |not null |
 | distance     |int      |not null |
+
+
+
+## Reviews 
+
+| Column Name  | DataType       |Details       |
+| -------------| ------------- | ------------- |
+| id           | bigint  |not null, primary key  |
+| Stars        | int  |not null, indexed, unique  |
+| comments        | textbox  |not null, indexed, unique  |
+| useful_count    | int  |not null |
+| funny_count     | int  |not null,indexed, unique  |
+| cool_count      | int     |not null |
