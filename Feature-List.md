@@ -24,8 +24,8 @@ MealMate is a web-based platform that enables users to discover and review resta
  ## User Profile (3 days)
   * They can see their own comments, can also save restaurants
 
- # CSS
-  * finishing touches on CSS (2.5 days)
+ # CSS (2.5 days)
+  * finishing touches on CSS
 
 ## BONUS
   * User can upload profile pictures
