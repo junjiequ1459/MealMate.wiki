@@ -12,11 +12,15 @@
 | created_at   | datetime|not null |
 | updated_at   |datetime |not null 
 
-* index on username, unique: true
-* index on email, unique: true
-* index on session_token, unique: true
-* has_many saved resturants
-* has_many reviews
+* username: a string representing the username of the user, indexed and unique
+* email: a string representing the email of the user, indexed and unique
+* fname: a string representing the first name of the user, not null
+* lname: a string representing the last name of the user, not null
+* zipcode: a string representing the zip code of the user, not null
+* password_digest: a string storing the password digest, not null
+* session_token: a string representing a session token for the user, indexed and unique
+* created_at: a datetime field indicating when the user was created, not null
+* updated_at: a datetime field indicating when the user was last updated, not null
 
 ## Business 
 
