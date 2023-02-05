@@ -1,42 +1,78 @@
-```
-{
-  "businesses": [
-    {
-      "id": "H4jJ7XB3CetIr1pg56CczQ",
-      "alias": "levain-bakery-new-york",
-      "name": "Levain Bakery",
-      "image_url": "https://s3-media3.fl.yelpcdn.com/bphoto/DH29qeTmPotJbCSzkjYJwg/o.jpg",
-      "is_closed": false,
-      "url": "https://www.yelp.com/biz/levain-bakery-new-york?adjust_creative=yD0aCC5is133nTOmMoAfqg&utm_campaign=yelp_api_v3&utm_medium=api_v3_business_search&utm_source=yD0aCC5is133nTOmMoAfqg",
-      "review_count": 9440,
-      "categories": [
-        {
-          "alias": "bakeries",
-          "title": "Bakeries"
+   ``` 
+     {
+        "business_id": "noByYNtDLQAra9ccqxdfDw",
+        "name": "H&M",
+        "address": "827-833 State St",
+        "city": "Santa Barbara",
+        "state": "CA",
+        "postal_code": "93101",
+        "latitude": 34.4202089255,
+        "longitude": -119.7004597389,
+        "stars": 3,
+        "review_count": 24,
+        "is_open": 1,
+        "attributes": {
+            "BusinessAcceptsCreditCards": "True",
+            "BikeParking": "True",
+            "BusinessParking": "{'garage': True, 'street': False, 'validated': False, 'lot': False, 'valet': False}",
+            "RestaurantsPriceRange2": "1"
+        },
+        "categories": "Women's Clothing, Accessories, Children's Clothing, Men's Clothing, Adult, Shopping, Fashion",
+        "hours": {
+            "Monday": "11:0-18:0",
+            "Tuesday": "11:0-18:0",
+            "Wednesday": "11:0-18:0",
+            "Thursday": "11:0-18:0",
+            "Friday": "11:0-18:0",
+            "Saturday": "11:0-18:0",
+            "Sunday": "11:0-18:0"
         }
-      ],
-      "rating": 4.5,
-      "coordinates": {
-        "latitude": 40.779961,
-        "longitude": -73.980299
-      },
-      "transactions": [],
-      "price": "$$",
-      "location": {
-        "address1": "167 W 74th St",
-        "address2": "",
-        "address3": "",
-        "city": "New York",
-        "zip_code": "10023",
-        "country": "US",
-        "state": "NY",
-        "display_address": [
-          "167 W 74th St",
-          "New York, NY 10023"
-        ]
-      },
-      "phone": "+19174643769",
-      "display_phone": "(917) 464-3769",
-      "distance": 8115.903194093832
     },
-```
+    {
+        "business_id": "IDtLPgUrqorrpqSLdfMhZQ",
+        "name": "Helena Avenue Bakery",
+        "address": "131 Anacapa St, Ste C",
+        "city": "Santa Barbara",
+        "state": "CA",
+        "postal_code": "93101",
+        "latitude": 34.4144445,
+        "longitude": -119.6906718,
+        "stars": 4,
+        "review_count": 389,
+        "is_open": 1,
+        "attributes": {
+            "RestaurantsTakeOut": "True",
+            "NoiseLevel": "u'average'",
+            "Caters": "True",
+            "Ambience": "{'touristy': False, 'hipster': True, 'romantic': False, 'divey': False, 'intimate': False, 'trendy': True, 'upscale': False, 'classy': False, 'casual': True}",
+            "RestaurantsReservations": "False",
+            "BusinessAcceptsCreditCards": "True",
+            "RestaurantsTableService": "False",
+            "GoodForKids": "True",
+            "RestaurantsPriceRange2": "2",
+            "WheelchairAccessible": "True",
+            "OutdoorSeating": "True",
+            "RestaurantsDelivery": "None",
+            "HasTV": "False",
+            "RestaurantsAttire": "'casual'",
+            "Alcohol": "u'none'",
+            "GoodForMeal": "{'dessert': False, 'latenight': False, 'lunch': True, 'dinner': False, 'brunch': True, 'breakfast': True}",
+            "DogsAllowed": "True",
+            "RestaurantsGoodForGroups": "True",
+            "HappyHour": "False",
+            "BusinessParking": "{'garage': False, 'street': True, 'validated': False, 'lot': False, 'valet': False}",
+            "BikeParking": "True",
+            "WiFi": "u'no'"
+        },
+        "categories": "Food, Restaurants, Salad, Coffee & Tea, Breakfast & Brunch, Sandwiches, Bakeries",
+        "hours": {
+            "Monday": "0:0-0:0",
+            "Tuesday": "8:0-14:0",
+            "Wednesday": "8:0-14:0",
+            "Thursday": "8:0-14:0",
+            "Friday": "8:0-14:0",
+            "Saturday": "8:0-14:0",
+            "Sunday": "8:0-14:0"
+        }
+    },
+```    
