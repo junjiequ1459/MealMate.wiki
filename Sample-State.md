@@ -1,33 +1,4 @@
-   ``` 
-     {
-        "business_id": "noByYNtDLQAra9ccqxdfDw",
-        "name": "H&M",
-        "address": "827-833 State St",
-        "city": "Santa Barbara",
-        "state": "CA",
-        "postal_code": "93101",
-        "latitude": 34.4202089255,
-        "longitude": -119.7004597389,
-        "stars": 3,
-        "review_count": 24,
-        "is_open": 1,
-        "attributes": {
-            "BusinessAcceptsCreditCards": "True",
-            "BikeParking": "True",
-            "BusinessParking": "{'garage': True, 'street': False, 'validated': False, 'lot': False, 'valet': False}",
-            "RestaurantsPriceRange2": "1"
-        },
-        "categories": "Women's Clothing, Accessories, Children's Clothing, Men's Clothing, Adult, Shopping, Fashion",
-        "hours": {
-            "Monday": "11:0-18:0",
-            "Tuesday": "11:0-18:0",
-            "Wednesday": "11:0-18:0",
-            "Thursday": "11:0-18:0",
-            "Friday": "11:0-18:0",
-            "Saturday": "11:0-18:0",
-            "Sunday": "11:0-18:0"
-        }
-    },
+```
     {
         "business_id": "IDtLPgUrqorrpqSLdfMhZQ",
         "name": "Helena Avenue Bakery",
@@ -74,5 +45,4 @@
             "Saturday": "8:0-14:0",
             "Sunday": "8:0-14:0"
         }
-    },
 ```    
