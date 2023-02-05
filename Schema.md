@@ -25,16 +25,19 @@
 | id           | bigint  |not null, primary key  |
 | business_id  | string  |not null|
 | name         | string  |not null, indexed, unique  |
-| address      | string  |not null|
+| address      | string  |not null |
+| city         | string  |not null |
 | state        | string  |not null |
 | postal_code  | string  |not null |
-| ratings      | int     |not null |
-| ratings      | int     |not null |
-| coordinates  | obj     |not null |
-| price        |int      |not null |
-| location     |obj      |not null |
-| phone        |string   |not null |
-| distance     |int      |not null |
+| latitude     | float   |not null |
+| longitude    | float   |not null |
+| stars        | int     |not null |
+| review_count | int     |not null |
+| is_open      | int     |not null |
+| attributes   | obj     |not null |
+| categories   | string  |not null |
+| hours        | obj     |
+
 
 
 
