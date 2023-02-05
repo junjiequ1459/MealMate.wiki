@@ -12,6 +12,7 @@
 | created_at   | datetime|not null |
 | updated_at   |datetime |not null 
 
+* id: a unique identifier for the user,
 * username: a string representing the username of the user, indexed and unique
 * email: a string representing the email of the user, indexed and unique
 * fname: a string representing the first name of the user, not null
