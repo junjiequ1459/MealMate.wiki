@@ -45,9 +45,12 @@
 
 | Column Name  | DataType       |Details       |
 | -------------| ------------- | ------------- |
-| id           | bigint  |not null, primary key  |
-| Stars        | int  |not null, indexed, unique  |
-| comments        | textbox  |not null, indexed, unique  |
-| useful_count    | int  |not null |
-| funny_count     | int  |not null,indexed, unique  |
+| id              | bigint  |not null, primary key  |
+| ratings         | float   |not null|
+| body            | textbox |
+| useful_count    | int     |not null |
+| funny_count     | int     |not null |
 | cool_count      | int     |not null |
+| author_id       | int     |not null ,unique|
+| business_id     | int     |not null |
+
