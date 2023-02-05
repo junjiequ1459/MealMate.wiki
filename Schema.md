@@ -23,8 +23,9 @@
 | Column Name  | DataType       |Details       |
 | -------------| ------------- | ------------- |
 | id           | bigint  |not null, primary key  |
-| alias        | string  |not null, indexed, unique  |
+| business_id  | string  |not null|
 | name         | string  |not null, indexed, unique  |
+| address      | string  |not null|
 | image url    | string  |not null |
 | url          | string  |not null,indexed, unique  |
 | ratings      | int     |not null |
