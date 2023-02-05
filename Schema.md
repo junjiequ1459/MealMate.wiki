@@ -26,8 +26,9 @@
 | business_id  | string  |not null|
 | name         | string  |not null, indexed, unique  |
 | address      | string  |not null|
-| image url    | string  |not null |
-| url          | string  |not null,indexed, unique  |
+| state        | string  |not null |
+| postal_code  | string  |not null |
+| ratings      | int     |not null |
 | ratings      | int     |not null |
 | coordinates  | obj     |not null |
 | price        |int      |not null |
