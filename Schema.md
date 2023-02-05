@@ -38,7 +38,20 @@
 | categories   | string  |not null |
 | hours        | obj     |
 
-
+* business_id: a unique identifier of the business.
+* name: the name of the business.
+* address: the street address of the business.
+* city: the city where the business is located.
+* state: the state where the business is located.
+* postal_code: the postal code of the business.
+* latitude: the latitude of the business.
+* longitude: the longitude of the business.
+* stars: the rating of the business.
+* review_count: the number of reviews for the business.
+* is_open: a flag indicating whether the business is currently open (1) or closed (0).
+* attributes: a hash of additional attributes of the business.
+* categories: a list of categories describing the type of business.
+* hours: a hash of the hours of operation for the business.
 
 
 ## Reviews 
