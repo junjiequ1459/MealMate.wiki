@@ -72,3 +72,11 @@
 | author_id       | int     |not null ,unique|
 | business_id     | int     |not null |
 
+## Review_Joins  
+
+| Column Name  | DataType       |Details       |
+| -------------| ------------- | ------------- |
+| id                | bigint  |not null, primary key  |
+| business_id       | int   |not null|foreign_key|indexed|
+| author_id         | int   |not null|foreign_key|indexed|
+
