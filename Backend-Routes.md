@@ -14,6 +14,11 @@
 
 ```DELETE /api/session``` - log out
 
+## Business
+ ```GET /api/business``` - restore session
+
+```POST /api/business/:id``` - log in
+
 
 ## Review
 
@@ -28,7 +33,7 @@
 
 ## Favorites
 
-```POST /api/likes``` - favorites a restaurant
+```POST /api/likes/:id``` - favorites a restaurant
 
 ```DELETE /api/likes/:id``` - unfavorites a restaurant
 
