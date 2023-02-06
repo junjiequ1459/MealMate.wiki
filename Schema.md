@@ -28,7 +28,6 @@
 | Column Name  | DataType       |Details       |
 | -------------| ------------- | ------------- |
 | id           | bigint  |not null, primary key  |
-| business_id  | string  |not null|
 | name         | string  |not null, indexed, unique  |
 | address      | string  |not null |
 | city         | string  |not null |
