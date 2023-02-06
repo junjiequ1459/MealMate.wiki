@@ -13,7 +13,7 @@
 ```/biz/:bizId```
 
   * ```Business Component```
-  * ```review_form```
+  * ```Review_Form```
 
 ```/biz/:bizId/edit```
 
