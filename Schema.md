@@ -69,14 +69,14 @@
 | useful_count    | int     |not null |
 | funny_count     | int     |not null |
 | cool_count      | int     |not null |
-| author_id       | int     |not null ,unique|
-| business_id     | int     |not null |
+| business_id     | int     |not null|foreign_key|indexed|
+| author_id       | int     |not null|foreign_key|indexed|
 
-## Review_Joins  
+## Favorite Reviews
 
 | Column Name  | DataType       |Details       |
 | -------------| ------------- | ------------- |
 | id                | bigint  |not null, primary key  |
-| business_id       | int   |not null|foreign_key|indexed|
-| author_id         | int   |not null|foreign_key|indexed|
+| user_id       | int   |not null|foreign_key|indexed|
+| review_id         | int   |not null|foreign_key|indexed|
 
