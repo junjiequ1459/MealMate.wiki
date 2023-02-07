@@ -33,8 +33,6 @@
 
 ## Favorites
 
-```POST /api/likes/:id``` - favorites a restaurant
-
 ```DELETE /api/likes/:id``` - unfavorites a restaurant
 
 
