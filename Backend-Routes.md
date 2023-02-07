@@ -22,13 +22,13 @@
 
 ## Review
 
-```GET /api/biz/:bizId``` -show review
+```GET /api/review/:bizId``` -show review
 
-```PATCH /api/biz/:bizId``` -edit review
+```PATCH /api/review/:bizId``` -edit review
 
-```DELETE /api/biz/:bizId``` -delete review
+```DELETE /api/review/:bizId``` -delete review
 
-```POST /api/biz/:bizId``` -post review
+```POST /api/review/:bizId``` -post review
 
 
 ## Favorites
