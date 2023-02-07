@@ -15,9 +15,9 @@
 ```DELETE /api/session``` - log out
 
 ## Business
- ```GET /api/business``` - restore session
+ ```GET /api/business``` - get all Business by filter
 
-```POST /api/business/:id``` - log in
+```POST /api/business/:id``` - get specific Business by id
 
 
 ## Review
